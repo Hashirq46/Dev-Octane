@@ -8,6 +8,7 @@ export default function Navbar() {
     { name: 'Home', to: 'home' },
     { name: 'About Us', to: 'about' },
     { name: 'Our Services', to: 'services' },
+    { name: 'Our Apps', to: 'featured-app' },
     { name: 'Our Team', to: 'team' },
     { name: 'Contact', to: 'contact' },
   ];
@@ -41,7 +42,7 @@ export default function Navbar() {
       </div>
       {open && (
         <div className="md:hidden bg-blackBg border-t border-secondaryBg">
-          <div className="px-2 pt-2 pb-3 space-y-1">
+          <div className="px-2 pt-2 pb-3 space-y-1 flex flex-col">
             {links.map(renderLink)}
           </div>
         </div>
@@ -49,4 +50,3 @@ export default function Navbar() {
     </nav>
   );
 }
-
