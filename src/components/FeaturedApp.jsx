@@ -65,7 +65,7 @@ export default function FeaturedApp() {
                 <Play className="w-5 h-5 text-accent" /> Product introduction
               </div>
               <video className="w-full aspect-video rounded-2xl bg-black border border-white/10 object-cover" controls preload="metadata" playsInline>
-                <source src="/videos/digital-khata-intro.mp4" type="video/mp4" />
+                <source src="https://github.com/Hashirq46/Dev-Octane/releases/latest/download/digital-khata-intro.mp4" type="video/mp4" />
                 Your browser does not support the video element.
               </video>
               <div className="mt-5 flex items-start gap-3 rounded-xl bg-black/25 p-4">
