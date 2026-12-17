@@ -4,6 +4,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
 import Services from './components/Services';
+import FeaturedApp from './components/FeaturedApp';
 import Team from './components/Team';
 import MissionVision from './components/MissionVision';
 import WhyChoose from './components/WhyChoose';
@@ -18,6 +19,7 @@ function App() {
         <section id="home"><Hero /></section>
         <section id="about"><About /></section>
         <section id="services"><Services /></section>
+        <FeaturedApp />
         <section id="team"><Team /></section>
         <section id="mission"><MissionVision /></section>
         <section id="why"><WhyChoose /></section>
@@ -29,4 +31,3 @@ function App() {
 }
 
 export default App;
-
