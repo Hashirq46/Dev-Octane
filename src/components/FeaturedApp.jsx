@@ -48,7 +48,7 @@ export default function FeaturedApp() {
                 ))}
               </div>
               <div className="flex flex-wrap gap-3">
-                <a href="/downloads/digital-khata.apk" download
+                <a href="https://github.com/Hashirq46/Dev-Octane/releases/latest/download/digital-khata.apk"
                   className="inline-flex items-center justify-center gap-2 rounded-xl bg-accent px-6 py-3 font-semibold text-blackBg hover:brightness-110 transition">
                   <ArrowDownToLine className="w-5 h-5" /> Download Android APK
                 </a>
